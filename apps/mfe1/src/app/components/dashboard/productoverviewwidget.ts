@@ -8,6 +8,7 @@ import { InputTextModule } from 'primeng/inputtext';
 import { TableModule } from 'primeng/table';
 import { TagModule } from 'primeng/tag';
 import { RatingModule } from 'primeng/rating';
+import { StylesLoader } from '../../styles-loader';
 
 interface Product {
   name: string;
@@ -28,10 +29,14 @@ interface Product {
     TableModule,
     TagModule,
     RatingModule,
+    StylesLoader
   ],
   template: `
+    <!-- If Styles Loader is not used, the Tailwind class
+    border-orange-700 is not applied. -->
+    <app-styles-loader />
     <div
-      class="bg-surface-0 dark:bg-surface-900 p-6 rounded-xl border border-surface-200 dark:border-surface-700 flex flex-col gap-4"
+      class="border-orange-700 bg-surface-0 dark:bg-surface-900 p-6 rounded-xl border border-surface-200 dark:border-surface-700 flex flex-col gap-4"
     >
       <div
         class="flex sm:items-center justify-between mb-4 sm:flex-row flex-col gap-2"
