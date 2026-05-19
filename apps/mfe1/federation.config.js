@@ -5,6 +5,7 @@ module.exports = withNativeFederation({
 
   exposes: {
     './Component': './apps/mfe1/src/app/app.ts',
+    './routes': './apps/mfe1/src/app/app.routes.ts',
   },
 
   shared: {

@@ -9,6 +9,6 @@ export const routes: Routes = [
   },
   {
     path: 'mfe1',
-    loadComponent: () => loadRemoteModule('mfe1', './Component'),
+    loadChildren: () => loadRemoteModule('mfe1', './routes'),
   },
 ];
